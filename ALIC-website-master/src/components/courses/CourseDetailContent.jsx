@@ -30,7 +30,7 @@ export const CourseDetailContent = ({ courseId }) => {
       try {
         setLoading(true);
         const res = await axios.get(
-          `https://alic-website-2-1.onrender.com/api/${id}`
+          `http://localhost:8000/api/${id}`
         );
         console.log(res.data);
         setProduct(res.data);

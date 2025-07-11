@@ -1,199 +1,6 @@
-// // import React, { useState } from "react";
-// // import CoursesnewSidebar from "./CoursesnewSidebar";
-
-// // import { Layout } from "../../layouts/Layout";
-
-// // import TargetJudiciaryCourse from "./TargetJudiciary";
-// // import FoundationCourses from "./FoundationCourse";
-// // import PrelimsTestSeries from "./PrelimsTestSeries";
-// // import MainsTestSeries from "./MainsTestSeries";
-// // import { CoursesAllGrid } from "../../components/courses/CoursesAllGrid";
-// // import OtherCoursesSlider from "./OtherCourses";
-// // import { useParams } from "react-router-dom";
-
-// // const CoursesPage = () => {
-// //   const [activeTab, setActiveTab] = useState("foundation");
-
-// //   const renderContent = () => {
-// //     switch (activeTab) {
-// //       case "target":
-// //         return <TargetJudiciaryCourse />;
-// //       case "prelims":
-// //         return <PrelimsTestSeries />;
-// //       case "mains":
-// //         return <MainsTestSeries />;
-// //       case "foundation":
-// //       default:
-// //         return <FoundationCourses />;
-// //     }
-// //   };
-
-// //   return (
-// //     <Layout header={9} footer={1}>
-
-// //       <div className="container-fluid courses-page">
-// //         <div className="row">
-// //           <div className="col-md-12">
-// //                 <CoursesAllGrid />
-// //           </div>
-// //           <div className="col-md-2 bg-light sidebar-wrapper">
-// //             <CoursesnewSidebar activeTab={activeTab} setActiveTab={setActiveTab} />
-// //           </div>
-
-// //           <div className="col-md-9 mx-auto py-4">
-
-// //             {/* <h5 className="mb-5">Available Courses</h5> */}
-
-// //               <div className="row">{renderContent()}</div>
-
-// //           </div>
-
-// //           <div className="col-md-12">
-// //             <OtherCoursesSlider />
-// //           </div>
-// //         </div>
-// //       </div>
-// //     </Layout>
-// //   );
-// // };
-
-// // export default CoursesPage;
-
-// import React, { useState } from "react";
-// import CoursesnewSidebar from "./CoursesnewSidebar";
-// import { Layout } from "../../layouts/Layout";
-// import TargetJudiciaryCourse from "./TargetJudiciary";
-// import FoundationCourses from "./FoundationCourse";
-// import PrelimsTestSeries from "./PrelimsTestSeries";
-// import MainsTestSeries from "./MainsTestSeries";
-// import { CoursesAllGrid } from "../../components/courses/CoursesAllGrid";
-// import OtherCoursesSlider from "./OtherCourses";
-
-// const CoursesPage = () => {
-//   const [activeTab, setActiveTab] = useState("foundation");
-//   const [selectedCourseId, setSelectedCourseId] = useState(null);
-
-//   console.log(selectedCourseId,'course id')
-
-//   const renderContent = () => {
-//     switch (activeTab) {
-//       case "target":
-//         return <TargetJudiciaryCourse />;
-//       case "prelims":
-//         return <PrelimsTestSeries />;
-//       case "mains":
-//         return <MainsTestSeries />;
-//       case "foundation":
-//       default:
-//         return <FoundationCourses selectedCourseId={selectedCourseId} />;
-//     }
-//   };
-
-//   return (
-//     <Layout header={9} footer={1}>
-//       <div className="container-fluid courses-page">
-//         <div className="row">
-//           <div className="col-md-12">
-//             <CoursesAllGrid />
-//           </div>
-//           <div className="col-md-2 bg-light sidebar-wrapper">
-//             <CoursesnewSidebar
-//               activeTab={activeTab}
-//               setActiveTab={setActiveTab}
-//               setSelectedCourseId={setSelectedCourseId}
-//             />
-//           </div>
-//           <div className="col-md-9 mx-auto py-4">
-//             <div className="row">{renderContent()}</div>
-//           </div>
-//           <div className="col-md-12">
-//             <OtherCoursesSlider />
-//           </div>
-//         </div>
-//       </div>
-//     </Layout>
-//   );
-// };
-
-// export default CoursesPage;
-
-// import React, { useState } from "react";
-// import CoursesnewSidebar from "./CoursesnewSidebar";
-// import { Layout } from "../../layouts/Layout";
-// import TargetJudiciaryCourse from "./TargetJudiciary";
-// import FoundationCourses from "./FoundationCourse";
-// import PrelimsTestSeries from "./PrelimsTestSeries";
-// import MainsTestSeries from "./MainsTestSeries";
-// import { CoursesAllGrid } from "../../components/courses/CoursesAllGrid";
-// import OtherCoursesSlider from "./OtherCourses";
-// import { useParams } from "react-router-dom";
-
-// const CoursesPage = () => {
-//   // coursesone
-//   const [filterSource, setFilterSource] = useState("sidebar"); // default: sidebar
-
-//   const [activeTab, setActiveTab] = useState("foundation");
-//   const [selectedCategoryId, setSelectedCategoryId] = useState(null);
-//   const [selectedSubCategoryId, setSelectedSubCategoryId] = useState(null);
-
-//   const renderContent = () => {
-//     switch (activeTab) {
-//       case "target":
-//         return <TargetJudiciaryCourse />;
-//       case "prelims":
-//         return <PrelimsTestSeries />;
-//       case "mains":
-//         return <MainsTestSeries />;
-//       case "foundation":
-//       default:
-//         return (
-//           <FoundationCourses
-//             selectedCategoryId={selectedCategoryId}
-//             selectedSubCategoryId={selectedSubCategoryId}
-//             useNewFilter={true} // ✅ IMPORTANT FIX   false true
-//           />
-//         );
-//     }
-//   };
-
-//   return (
-//     <Layout header={9} footer={1}>
-//       <div className="container-fluid courses-page">
-//         <div className="row">
-//           <div className="col-md-12">
-//             <CoursesAllGrid />
-//           </div>
-//           <h3 className="text-center  fw-bold mb-2 d-none d-sm-block">
-//             <span
-//               style={{ borderBottom: "3px solid red", paddingBottom: "5px" }}
-//             >
-//               Explore Our Courses
-//             </span>
-//           </h3>
-//           <div className="col-md-2 bg-light sidebar-wrapper">
-//             <CoursesnewSidebar
-//               activeTab={activeTab}
-//               setActiveTab={setActiveTab}
-//               setSelectedCategoryId={setSelectedCategoryId}
-//               setSelectedSubCategoryId={setSelectedSubCategoryId}
-//             />
-//           </div>
-//           <div className="col-md-9 mx-auto py-4">
-//             <div className="row">{renderContent()}</div>
-//           </div>
-//           <div className="col-md-12">
-//             <OtherCoursesSlider />
-//           </div>
-//         </div>
-//       </div>
-//     </Layout>
-//   );
-// };
-
-// export default CoursesPage;
 
 
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import CoursesnewSidebar from "./CoursesnewSidebar";
 import { Layout } from "../../layouts/Layout";
 import TargetJudiciaryCourse from "./TargetJudiciary";
@@ -202,12 +9,27 @@ import PrelimsTestSeries from "./PrelimsTestSeries";
 import MainsTestSeries from "./MainsTestSeries";
 import { CoursesAllGrid } from "../../components/courses/CoursesAllGrid";
 import OtherCoursesSlider from "./OtherCourses";
-import { useParams, useNavigate } from "react-router-dom";
+import { useParams, useNavigate, useLocation } from "react-router-dom";
 
 const CoursesPage = () => {
   const [activeTab, setActiveTab] = useState("foundation");
   const [selectedCategoryId, setSelectedCategoryId] = useState(null);
   const [selectedSubCategoryId, setSelectedSubCategoryId] = useState(null);
+  const location = useLocation();
+  const state = location.state;
+
+  console.log("state :",state?.categoryTitle, " Activetab : ", activeTab);
+
+    const titleToTabMap = {
+    "Recorded Course": "target",
+    "Prelims Test Series": "prelims",   // or "mains" if needed
+    "Mains Test Series": "mains",   // or "mains" if needed
+    "Test Series": "mains",   // or "mains" if needed
+    "Live Course": "foundation"
+  };
+  useEffect(() => {
+    setActiveTab(titleToTabMap[state?.categoryTitle] || "foundation");
+  },[state]);
 
   const navigate = useNavigate();
 
@@ -219,6 +41,9 @@ const CoursesPage = () => {
     setActiveTab("foundation");
     navigate(`/courses-layout/${subsubId}`);
   };
+  // console.log("active tab : ",activeTab)
+
+  
 
   const renderContent = () => {
     switch (activeTab) {
@@ -228,16 +53,17 @@ const CoursesPage = () => {
         return <PrelimsTestSeries />;
       case "mains":
         return <MainsTestSeries />;
-      case "foundation":
-      default:
-        return (
-          <FoundationCourses
+        
+        case "foundation":
+          return (
+            <FoundationCourses
             selectedCategoryId={selectedCategoryId}
             selectedSubCategoryId={selectedSubCategoryId}
-            useNewFilter={useNewFilter}
-            
-          />
-        );
+            useNewFilter={useNewFilter}   
+            />
+          );
+          default:
+        return <MainsTestSeries />;
     }
   };
 
@@ -260,7 +86,7 @@ const CoursesPage = () => {
             </span>
           </h3>
 
-          <div className="col-md-2 bg-light sidebar-wrapper">
+          <div className="col-md-2  sidebar-wrapper">
             <CoursesnewSidebar
               activeTab={activeTab}
               setActiveTab={setActiveTab}

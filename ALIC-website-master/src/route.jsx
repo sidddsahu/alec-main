@@ -83,17 +83,19 @@ function App() {
         <Route path="/judgements-details/:id" element={< JudgementDetails/>} />
         <Route path="/course-details/:id" element={<CoursesDetails />} />
         <Route path="/foundation" element={<Foundation />} />
-        <Route path="/coursesone" element={<CoursesPage />} />
-        <Route path="/coursesone/:courseId" element={<CoursesPage />} />
+        
+       
         <Route path="/foundation-courses" element={<FoundationCourses />} />
 
 
         {/* <Route path="/foundation-courses/:id" element={<FoundationCoursess/>} /> */}
 
         <Route path="/courses-layout/:id" element={<CourseLayout />} />
+        <Route path="/coursesone/:courseId" element={<CoursesPage />} />
+        <Route path="/coursesone" element={<CoursesPage />} />
 
 
-
+        
         {/* -----------------About Section - Routing------------------------ */}
         <Route path="/about" element={<About />} />
         <Route path="/about-institue" element={<AboutInstitute />} />

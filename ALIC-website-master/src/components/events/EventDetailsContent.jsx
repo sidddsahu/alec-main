@@ -20,7 +20,7 @@ export const EventDetailsContent = () => {
       try {
         setLoading(true);
         const res = await axios.get(
-          `https://alic-website-2-1.onrender.com/event/${id}`
+          `http://localhost:8000/event/${id}`
         );
         setEvent(res.data);
       } catch (err) {

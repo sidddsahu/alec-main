@@ -26,7 +26,7 @@ export const BlogOne = () => {
   const fetchBlogs = async () => {
     try {
       const response = await fetch(
-        "https://alic-website-2-1.onrender.com/blog/display"
+        "http://localhost:8000/blog/display"
       );
       if (!response.ok) {
         throw new Error("Failed to fetch blogs");

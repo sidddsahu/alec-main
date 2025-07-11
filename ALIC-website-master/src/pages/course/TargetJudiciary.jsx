@@ -1216,7 +1216,7 @@ const TargetJudiciaryCourse = ({ selectedCategoryId }) => {
   }
 
   return (
-    <div className="py-4" style={{ backgroundColor: "#f5f7fa" }}>
+    <div className="py-4 bg-rose-600" style={{ backgroundColor: "#f5f7fa" }}>
       <div className="container">
         <div className="row justify-content-center">
           {filteredCourses.length > 0 ? (
@@ -1333,7 +1333,7 @@ export default TargetJudiciaryCourse;
 //     setLoading(true);
 //     try {
 //       const { data } = await axios.get(
-//         `https://alic-website-2-1.onrender.com/api/allcourse`
+//         `http://localhost:8000/api/allcourse`
 //       );
 //       if (data) {
 //         setCourses(data);

@@ -13,7 +13,7 @@ const SuccessStories = () => {
     const fetchStories = async () => {
       try {
         const response = await fetch(
-          "https://alic-website-2-1.onrender.com/success/display"
+          "http://localhost:8000/success/display"
         );
         if (!response.ok) {
           throw new Error("Failed to fetch success stories");

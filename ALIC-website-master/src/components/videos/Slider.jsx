@@ -115,7 +115,7 @@ export const Slider = () => {
     const fetchStories = async () => {
       try {
         const response = await axios.get(
-          "https://alic-website-2-1.onrender.com/url/display"
+          "http://localhost:8000/url/display"
         );
         setStories(response.data.data);
         // console.log(stories, "aaaaaaaaaaaaaaaaaaaaaaaaaa");
